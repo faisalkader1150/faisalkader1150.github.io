@@ -19,18 +19,98 @@
     "Using finite-element models to explore possible thermal mechanisms.",
     "Organising analysis and research visualisations with Python."
   ],
-  "methods": ["Femtosecond laser processing", "Optical microscopy", "SEM", "Raman spectroscopy", "Thermal modelling", "Thermomechanical analysis"],
-  "tools": ["COMSOL Multiphysics", "Python"],
+  "methods": [
+    "Femtosecond laser processing",
+    "Optical microscopy",
+    "SEM",
+    "Raman spectroscopy",
+    "Thermal modelling",
+    "Thermomechanical analysis"
+  ],
+  "tools": [
+    "COMSOL Multiphysics",
+    "Python"
+  ],
   "galleryNote": "Selected qualitative views from different parts of the study. These are not a matched-specimen or numerical comparison.",
   "gallery": [
+    {
+      "id": "simulation",
+      "label": "COMSOL",
+      "kind": "Supporting model output",
+      "images": [
+        {
+          "src": "/media/research/model-thermal-view.png",
+          "title": "Thermal-field visualisation",
+          "alt": "Perspective thermal-field visualisation from the simulation report with all numerical axes and legends omitted",
+          "caption": "Thermal-field visualisation from the simulation report, showing the model's localised heating pattern. This is a calculated response; numerical axes and the colour scale are withheld."
+        },
+        {
+          "src": "/media/research/model-mesh-view.png",
+          "title": "Finite-element mesh",
+          "alt": "A native COMSOL view of the bulk model's finite-element mesh without numerical labels",
+          "caption": "Native COMSOL view of the bulk comparison model's mesh. It shows how the stacked-plate geometry is divided into computational elements for finite-element analysis."
+        },
+        {
+          "src": "/media/research/model-local-response.png",
+          "title": "Local thermal response",
+          "alt": "Native COMSOL local temperature-field view with numerical annotations removed",
+          "caption": "A native COMSOL field showing a conditional thermal response to prescribed energy deposition. It helps explore heating around the interface. Display proportions are adjusted and numerical scales are withheld."
+        },
+        {
+          "src": "/media/research/model-deposition-field.png",
+          "title": "Prescribed energy deposition",
+          "alt": "Native COMSOL view of the prescribed volumetric energy-deposition field without numerical labels",
+          "caption": "The assumed spatial energy-deposition field used in the supporting local model. It defines the heating input; it is not an optical measurement. Display proportions are adjusted and numerical scales are withheld."
+        },
+        {
+          "src": "/media/research/model-thermal-gradient.png",
+          "title": "Temperature-gradient field",
+          "alt": "Native COMSOL temperature-gradient magnitude map without numerical labels",
+          "caption": "Calculated temperature-gradient magnitude around the locally heated region. It helps examine where temperature changes most rapidly within this model. Display proportions are adjusted and numerical scales are withheld."
+        },
+        {
+          "src": "/media/research/model-radial-heat-flow.png",
+          "title": "Radial heat-flow field",
+          "alt": "Native COMSOL calculated radial conductive heat-flux map with numerical labels withheld",
+          "caption": "Calculated radial conductive heat flux in the local model. The field helps explore how heat is transported away from the heated region. Display proportions are adjusted and numerical scales are withheld."
+        },
+        {
+          "src": "/media/research/model-axial-heat-flow.png",
+          "title": "Axial heat-flow field",
+          "alt": "Native COMSOL signed axial conductive heat-flux map with numerical labels withheld",
+          "caption": "Calculated signed axial conductive heat flux around the deposition region. Opposing colours indicate opposite axial directions within this field. Display proportions are adjusted and numerical scales are withheld."
+        },
+        {
+          "src": "/media/research/model-phase-response.png",
+          "title": "Conditional phase response",
+          "alt": "Native COMSOL apparent liquid-fraction map from the prescribed-source model without numerical labels",
+          "caption": "Apparent liquid fraction calculated under the model's phase-change assumptions. This conditional response is used to explore a possible thermal mechanism. Display proportions are adjusted and numerical scales are withheld."
+        }
+      ]
+    },
     {
       "id": "microscopy",
       "label": "Microscopy",
       "kind": "Experimental observation",
       "images": [
-        {"src": "/media/research/microscopy-track-detail.webp", "title": "Processed-track detail", "alt": "Optical micrograph showing curved laser-processed tracks in sapphire", "caption": "Curved laser-processed tracks viewed by optical microscopy. I use these images to examine the continuity and appearance of the processed region. Shown without a numerical scale."},
-        {"src": "/media/research/microscopy-local-features.webp", "title": "Local track features", "alt": "Optical micrograph showing the local appearance of neighbouring processed tracks", "caption": "A closer view of neighbouring processed tracks. Microscopy helps me inspect local features and select regions for further characterisation."},
-        {"src": "/media/research/microscopy-central-region.webp", "title": "Central processed region", "alt": "Optical micrograph of a central processed region with visible radial discontinuities", "caption": "Visible discontinuities around a central processed region. I inspect their morphology as part of the study of interfacial modification and cracking."}
+        {
+          "src": "/media/research/microscopy-track-detail.webp",
+          "title": "Processed-track detail",
+          "alt": "Optical micrograph showing curved laser-processed tracks in sapphire",
+          "caption": "Curved laser-processed tracks viewed by optical microscopy. I use these images to examine the continuity and appearance of the processed region. Shown without a numerical scale."
+        },
+        {
+          "src": "/media/research/microscopy-local-features.webp",
+          "title": "Local track features",
+          "alt": "Optical micrograph showing the local appearance of neighbouring processed tracks",
+          "caption": "A closer view of neighbouring processed tracks. Microscopy helps me inspect local features and select regions for further characterisation."
+        },
+        {
+          "src": "/media/research/microscopy-central-region.webp",
+          "title": "Central processed region",
+          "alt": "Optical micrograph of a central processed region with visible radial discontinuities",
+          "caption": "Visible discontinuities around a central processed region. I inspect their morphology as part of the study of interfacial modification and cracking."
+        }
       ]
     },
     {
@@ -38,18 +118,27 @@
       "label": "Raman",
       "kind": "Experimental measurement",
       "images": [
-        {"src": "/media/research/raman-spectral-response.png", "title": "Raman spectral response", "alt": "Measured Raman trace from a processed location, shown without numerical axes or peak annotations", "caption": "A measured Raman response used for material characterisation. Numerical axes, peak labels and acquisition details are withheld; the original coloured trace is retained."}
+        {
+          "src": "/media/research/raman-spectral-response.png",
+          "title": "Raman spectral response",
+          "alt": "Measured Raman trace from a processed location, shown without numerical axes or peak annotations",
+          "caption": "A measured Raman response used for material characterisation. Numerical axes, peak labels and acquisition details are withheld; the original coloured trace is retained."
+        }
       ]
+    }
+  ],
+  "animations": [
+    {
+      "title": "Local pulse heating",
+      "src": "/media/research/model-pulse-heating.mp4",
+      "poster": "/media/research/model-pulse-poster.png",
+      "caption": "The local temperature field develops during a modelled pulse. Frames come from the stored COMSOL solution, using a fixed colour range."
     },
     {
-      "id": "simulation",
-      "label": "Simulation",
-      "kind": "Supporting model output",
-      "images": [
-        {"src": "/media/research/model-thermal-view.png", "title": "Thermal-field visualisation", "alt": "Perspective thermal-field visualisation from the simulation report with all numerical axes and legends omitted", "caption": "Thermal-field visualisation from the simulation report, showing the model's localised heating pattern. This is a calculated response; numerical axes and the colour scale are withheld."},
-        {"src": "/media/research/model-mesh-view.png", "title": "Finite-element mesh", "alt": "A native COMSOL view of the bulk model's finite-element mesh without numerical labels", "caption": "Native COMSOL view of the bulk comparison model's mesh. It shows how the stacked-plate geometry is divided into computational elements for finite-element analysis."},
-        {"src": "/media/research/model-local-response.png", "title": "Local thermal response", "alt": "Native COMSOL local temperature-field view with numerical annotations removed", "caption": "A native COMSOL field showing a conditional thermal response to prescribed energy deposition. It helps explore heating around the interface. Display proportions are adjusted and numerical scales are withheld."}
-      ]
+      "title": "Post-pulse cooling",
+      "src": "/media/research/model-post-pulse-cooling.mp4",
+      "poster": "/media/research/model-cooling-poster.png",
+      "caption": "Heat spreads away from the initially heated region during the local model's cooling stage. The colour range is the same as in the heating animation."
     }
   ]
 }

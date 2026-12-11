@@ -20,11 +20,11 @@ walk(content);
 walk(research);
 assert(research.title && research.supervisor?.name, 'Research title and supervisor are required');
 assert.equal(new URL(research.supervisor.url).hostname, 'pure.bit.edu.cn', 'Use the official supervisor profile');
-assert.deepEqual(research.gallery.map(group => group.id), ['microscopy', 'raman', 'simulation']);
+assert.deepEqual(research.gallery.map(group => group.id), ['simulation', 'microscopy', 'raman']);
 const researchAssets = [];
 function checkResearch(value) {
   if (typeof value === 'string') {
-    assert(!/\d|(?:^|\s)[A-Z]:[\\/]|\.mph\b|\.docx\b|\.tiff?\b|\.csv\b/i.test(value), 'Public research text must exclude numbers and private source references');
+    assert(!/\d|(?:^|\s)[A-Z]:[\\/]|\.mph\b|\.docx\b|\.tiff?\b|\.csv\b/i.test(value.replace(/\.mp4$/, '')), 'Public research text must exclude numbers and private source references');
   } else if (Array.isArray(value)) value.forEach(checkResearch);
   else if (value && typeof value === 'object') Object.values(value).forEach(checkResearch);
 }
@@ -38,6 +38,12 @@ for (const group of research.gallery) {
   }
 }
 assert.equal(researchAssets.length, new Set(researchAssets).size, 'Duplicate research images');
+assert(Array.isArray(research.animations) && research.animations.length > 0, 'Research animations are required');
+for (const clip of research.animations) {
+  assert(clip.title && clip.caption, 'Research videos need titles and captions');
+  assert(/^\/media\/research\/[a-z-]+\.mp4$/.test(clip.src), 'Videos must use neutral names');
+  assert(/^\/media\/research\/[a-z-]+\.png$/.test(clip.poster), 'Videos need a redacted poster image');
+}
 for (const file of localFiles) {
   const target = path.resolve(root, 'public', file.slice(1));
   assert(target.startsWith(path.resolve(root, 'public') + path.sep), 'Invalid local media path');
@@ -45,4 +51,4 @@ for (const file of localFiles) {
   assert(bytes.length > 0, `Empty media: ${file}`);
   if (file.endsWith('.pdf')) assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
 }
-console.log(`Content checked: ${content.projects.length} projects; ${localFiles.size} local media files; ${researchAssets.length} qualitative research images; no numerical research labels or Supabase media URLs.`);
+console.log(`Content checked: ${content.projects.length} projects; ${localFiles.size} local media files; ${researchAssets.length} qualitative research images; ${research.animations.length} animations; no numerical research labels or Supabase media URLs.`);

@@ -6,6 +6,8 @@ The content and media were exported from the public portfolio during the migrati
 
 ## Edit the portfolio on GitHub
 
+Read the **[step-by-step editing guide](PORTFOLIO_EDITING_GUIDE.md)** for direct editor links, replacing the CV and portrait, updating research images and videos, and recovering earlier text.
+
 1. Open `content/portfolio.json` in this repository and choose the pencil icon.
 2. Edit the text inside quotation marks. Preserve commas, brackets and quotation marks.
 3. Commit the change to `main`.
@@ -49,7 +51,9 @@ For a project repository such as `portfolio`, the workflow automatically applies
 
 ## Scope
 
-The current design includes an academic introduction and a detailed sapphire research case study. Its image gallery presents experimental microscopy, a measured Raman trace, a thermal visualisation from the simulation report, and native COMSOL mesh and local-field views. The supervisor's name links to the official university profile. Images from separate specimens and model cases are identified as qualitative views, not a matched comparison.
+The current design includes an academic introduction and a detailed sapphire research case study. The original laser-processing illustration appears beside the thermal-model view and on the laser-research project card. The gallery opens with COMSOL, then Microscopy, then Raman. It includes a report visualisation and native COMSOL mesh, temperature, deposition, gradient, conductive heat-flux and conditional phase-response views. The supervisor's name links to the official university profile. Images from separate specimens and model cases are identified as qualitative views, not a matched comparison.
+
+The COMSOL category also includes browser-playable pulse-heating and post-pulse-cooling animations. These are rendered from stored native solutions without recomputing or changing the source model. Every frame has numerical decorations removed. The colour range stays fixed across both clips; playback timing is adjusted for presentation. The native local view uses adjusted display proportions. Video encoding is for viewing, not extracting numerical data.
 
 Public image copies in `public/media/research/` use exact non-AI cropping and label removal. Numerical axes, peak labels, processing settings and metadata have been removed. Retained microscopy pixels and the coloured Raman trace are unchanged. Original documents, raw measurements and model files are excluded. Keep numeric values out of research captions, alt text and filenames as well as the images themselves.
 
