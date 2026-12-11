@@ -49,4 +49,6 @@ For a project repository such as `portfolio`, the workflow automatically applies
 
 ## Scope
 
+The current design includes an academic introduction, research-interest tags and a COMSOL section with temperature, mesh and heat-flow illustration modes. The illustrations are original website schematics, not exported research results. No simulation data, physical model dimensions or processing settings are included. Edit research interests in `profile.researchInterests`; the COMSOL project and skill entries are in the same content file as the other portfolio sections.
+
 This repository contains the public portfolio content and its referenced public media. It excludes database credentials, Supabase account access, the previous authentication system, private source backups and local work logs. The existing external contact/social links are preserved.

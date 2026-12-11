@@ -1,5 +1,7 @@
 "use client";
 
+import AcademicHero from "@/components/academic-hero";
+import ThermalResearch, { ThermalModelScene } from "@/components/thermal-research";
 import { type ReactNode, useEffect, useRef, useState } from "react";
 import { ArrowRight, ArrowUpRight, BriefcaseBusiness, Check, Copy, Download, FlaskConical, Globe, GraduationCap, Mail, MapPin, Menu, MessageCircle, Phone, Settings2, Trophy, Workflow, X } from "lucide-react";
 import { sitePath } from "@/lib/site-path";
@@ -77,6 +79,7 @@ function MechanicalScene() {
 
 function ProjectVisual({ project, context = "card" }: { project: Project; context?: string }) {
   if (project.image) return <div className="project-image"><img src={sitePath(project.image)} alt={project.title} loading="lazy" /></div>;
+  if (project.visual === "simulation") return <div className="project-visual visual-simulation"><ThermalModelScene compact /><span className="visual-caption">Conceptual illustration · Not a result plot</span></div>;
   return <div className={`project-visual visual-${project.visual}`}>{project.visual === "laser" ? <LaserScene compact sceneId={`${context}-${project.id}`} /> : project.visual === "automation" ? <AutomationScene /> : <MechanicalScene />}<span className="visual-caption">{project.visual === "automation" ? "Workflow illustration" : project.visual === "mechanical" ? "Integration illustration" : "Research illustration"}</span></div>;
 }
 
@@ -94,7 +97,7 @@ export default function Portfolio({ content, view = "home" }: { content: Portfol
   const dialog = useRef<HTMLDialogElement>(null);
   const categories = ["All work", ...new Set(projects.map(project => project.category))];
   const filteredProjects = filter === "All work" ? projects : projects.filter(project => project.category === filter);
-  const shownProjects = view === "home" ? projects.slice(0, 3) : filteredProjects;
+  const shownProjects = view === "home" ? projects.slice(0, 4) : filteredProjects;
   const navigation: [string, string, PortfolioView][] = [["Home", "/", "home"], ["About", "/about", "about"], ["Research & projects", "/research", "research"], ["Experience", "/experience", "experience"], ["Contact", "/contact", "contact"]];
   const whatsappNumber = profile.whatsapp.replace(/\D/g, "");
   const professionalTitles = profile.titles;
@@ -140,29 +143,19 @@ export default function Portfolio({ content, view = "home" }: { content: Portfol
 
     <main id="main">
       {view === "home" && <>
-        <section className="profile-hero" aria-labelledby="hero-title">
-          <div className="hero-orbit orbit-one" aria-hidden="true" /><div className="hero-orbit orbit-two" aria-hidden="true" />
-          <div className="profile-hero-inner shell">
-            <div className="hero-portrait-wrap"><div className="hero-portrait">{profile.photo ? <img src={sitePath(profile.photo)} alt={"Portrait of " + profile.name} width={248} height={248} fetchPriority="high" /> : <span>{profile.initials}</span>}</div><span className="portrait-emblem" aria-hidden="true"><FlaskConical size={26} /></span><span className="portrait-spark spark-one" aria-hidden="true" /><span className="portrait-spark spark-two" aria-hidden="true" /></div>
-            <h1 id="hero-title" className="profile-hero-name">{profile.name}</h1>
-            <div className="hero-badges" aria-label="Professional titles and location">{professionalTitles.map((title, index) => <span className={"hero-badge title-badge title-tone-" + index % 2} key={index}>{index % 2 === 0 ? <Settings2 size={19} aria-hidden="true" /> : <FlaskConical size={19} aria-hidden="true" />}<span>{title}</span></span>)}{profile.location && <span className="hero-badge location-badge"><MapPin size={18} aria-hidden="true" /><span>{profile.location}</span></span>}</div>
-            {profile.headline && <p className="profile-hero-headline">{profile.headline.split("\n").join(" ")}</p>}
-            <p className="profile-hero-intro">{profile.intro}</p>
-            <div className="hero-actions"><a className="button button-primary" href={sitePath("/research")}>Explore my work <ArrowUpRight size={19} /></a>{profile.cv && <a className="button button-outline" href={sitePath(profile.cv)} target="_blank" rel="noreferrer">Download CV <Download size={17} /></a>}</div>
-            {socialIcons}
-            {education[0]?.institution && <p className="hero-affiliation"><GraduationCap size={16} aria-hidden="true" />{education[0].institution}</p>}
-          </div>
-        </section>
-        <div className="focus-strip"><div className="shell focus-inner"><span>FROM RESEARCH TO PRACTICE</span><div><span><FlaskConical size={16} />Laser processing</span><span>Mechanical engineering</span><span><Workflow size={16} />Workflow automation</span></div></div></div>
+        <AcademicHero content={content} socialIcons={socialIcons} />
+        <div className="focus-strip"><div className="shell focus-inner"><span>FROM RESEARCH TO PRACTICE</span><div><span><FlaskConical size={16} />Laser processing</span><span>COMSOL modelling</span><span><Workflow size={16} />Workflow automation</span></div></div></div>
       </>}
 
       {view === "about" && <PageIntro label="BACKGROUND & DIRECTION" title="About me.">Mechanical engineering, precision manufacturing, and the practical experience behind my work.</PageIntro>}
-      {view === "research" && <PageIntro label="RESEARCH & PRACTICAL WORK" title="Research & projects.">Explore my work in femtosecond laser processing, mechanical integration, and n8n workflow automation.</PageIntro>}
+      {view === "research" && <PageIntro label="RESEARCH & PRACTICAL WORK" title="Research & projects.">Experimental laser joining, supporting COMSOL modelling, and practical engineering and automation projects.</PageIntro>}
       {view === "experience" && <PageIntro label="PROFESSIONAL EXPERIENCE" title="Learning by doing.">Engineering, international collaboration, and the experience of turning technical work into useful solutions.</PageIntro>}
       {view === "contact" && <PageIntro label="GET IN TOUCH" title="Let's talk.">For research opportunities, engineering projects, or workflow automation, you can reach me through the channels below.</PageIntro>}
 
+      {(view === "home" || view === "research") && <ThermalResearch showLink={view === "home"} />}
+
       {(view === "home" || view === "research") && <section className="work-section shell section-space" id="work" aria-labelledby="work-title">
-        <div className="section-top"><div><p className="eyebrow section-number">SELECTED WORK</p><h2 id="work-title">Research with purpose.<br /><span className="muted-word">Systems that work.</span></h2></div>{view === "home" ? <a className="text-link" href={sitePath("/research")}>All research & projects <ArrowRight size={17} /></a> : <p className="section-note">Select a project to read about its purpose, my role, and the tools involved.</p>}</div>
+        <div className="section-top"><div><p className="eyebrow section-number">SELECTED WORK</p><h2 id="work-title">Research &amp; selected work.<br /><span className="muted-word">From experiments to interpretation.</span></h2></div>{view === "home" ? <a className="text-link" href={sitePath("/research")}>All research & projects <ArrowRight size={17} /></a> : <p className="section-note">Select a project to read about its purpose, my role, and the tools involved.</p>}</div>
         {view === "research" && projects.length > 0 && <div className="work-filters" aria-label="Filter projects">{categories.map(category => <button type="button" key={category} aria-pressed={filter === category} className={filter === category ? "filter active" : "filter"} onClick={() => setFilter(category)}>{category}<span>{String(category === "All work" ? projects.length : projects.filter(project => project.category === category).length).padStart(2, "0")}</span></button>)}</div>}
         <div className="work-grid">{shownProjects.map(project => <button type="button" className={"work-card" + (project.visual === "laser" ? " featured" : "")} key={project.id} onClick={() => setActiveProject(project)} aria-label={"Explore " + project.title}>
           <ProjectVisual project={project} /><div className="work-card-copy"><div className="project-meta"><span>{project.category}</span><span>{project.period}</span></div><h3>{project.title}</h3><p>{project.summary}</p><div className="project-tags">{project.technologies.slice(0, 4).map(tag => <span key={tag}>{tag}</span>)}</div><div className="work-card-bottom"><span className={project.status.toLowerCase().includes("ongoing") ? "project-status ongoing" : "project-status"}>{project.status}</span><span className="card-detail">Project details <ArrowUpRight size={18} /></span></div></div>

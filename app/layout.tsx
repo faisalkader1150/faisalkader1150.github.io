@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import localFont from "next/font/local";
 import { sitePath } from "@/lib/site-path";
 import "./globals.css";
+import "./research-refresh.css";
 
 const manrope = localFont({
   src: "../public/fonts/manrope.woff2",
@@ -11,8 +12,8 @@ const manrope = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Mohammad Faisal Kader | Mechanical Engineering & Automation",
-  description: "Mechanical engineering, femtosecond laser processing, practical prototyping, and n8n workflow automation. Explore the work of Mohammad Faisal Kader.",
+  title: "Mohammad Faisal Kader | Laser Research & Mechanical Engineering",
+  description: "MSc research in Mechanical Engineering at Beijing Institute of Technology. Experimental laser joining, COMSOL thermal modelling, Python-assisted analysis and engineering projects.",
   icons: { icon: sitePath("/favicon.svg"), shortcut: sitePath("/favicon.svg") },
 };
 

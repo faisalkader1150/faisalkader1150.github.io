@@ -62,6 +62,7 @@ export const profileSchema = z
     shortName: z.string().min(1).max(80),
     initials: z.string().min(1).max(8),
     role: label,
+    researchInterests: z.array(z.string().trim().min(1).max(120)).max(8).default([]),
     titles: z.array(z.string().trim().min(1).max(120)).max(12).default([
       "Mechanical Engineer",
       "Laser Micro- and Nanofabrication Researcher",
@@ -96,7 +97,7 @@ export const projectSchema = z
     role: label,
     highlights: z.array(listItem).max(12),
     technologies: z.array(z.string().max(120)).max(24),
-    visual: z.enum(["laser", "automation", "mechanical"]),
+    visual: z.enum(["laser", "simulation", "automation", "mechanical"]),
     image: pathOrWebUrl,
     link: pathOrWebUrl,
   })

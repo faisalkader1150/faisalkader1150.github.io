@@ -3,17 +3,17 @@
     "name": "Mohammad Faisal Kader",
     "shortName": "Faisal Kader",
     "initials": "FK",
-    "role": "Mechanical engineering master’s student",
+    "role": "MSc student in Mechanical Engineering",
     "titles": [
       "Mechanical Engineer",
       "Laser Micro- and Nanofabrication Researcher"
     ],
     "location": "Beijing, China",
-    "headline": "Mechanical Engineering at\na finer scale.",
-    "intro": "I’m a mechanical engineering master’s student at Beijing Institute of Technology. My work spans laser processing of transparent materials, mechanical prototyping, and n8n workflow automation.",
+    "headline": "Laser processing and thermal modelling.",
+    "intro": "I am a mechanical engineering MSc student at Beijing Institute of Technology. My research combines femtosecond laser-joining experiments with COMSOL modelling to explore material response in transparent materials.",
     "about": [
       "After earning my bachelor’s degree at Beijing Institute of Graphic Communication, I began master’s studies in Mechanical Engineering at Beijing Institute of Technology in September 2025.",
-      "My current research focuses on femtosecond laser bonding and fabrication of transparent materials. I’m interested in precision manufacturing and the connections between laser processing, materials engineering, and advanced device manufacturing.",
+      "My current research focuses on femtosecond laser joining of transparent materials. I carry out physical experiments and examine the processed material using microscopy, SEM and Raman spectroscopy. COMSOL Multiphysics and Python-assisted analysis support my interpretation of the thermal response.",
       "Outside the lab, I have worked in machine maintenance, prototyping, and international business. I have also developed n8n workflows for social media publishing and customer email support."
     ],
     "email": "mohammadkader1150@gmail.com",
@@ -32,11 +32,16 @@
       },
       {
         "platform": "github",
-        "url": "https://github.com/"
+        "url": "https://github.com/faisalkader1150"
       }
     ],
     "photo": "/media/faisal-portrait.png",
-    "cv": "/media/faisal-kader-cv.pdf"
+    "cv": "/media/faisal-kader-cv.pdf",
+    "researchInterests": [
+      "Laser–material interaction",
+      "Thermal modelling",
+      "Precision manufacturing"
+    ]
   },
   "projects": [
     {
@@ -48,15 +53,44 @@
       "summary": "Current master’s research into femtosecond laser welding and bonding of transparent materials, within a broader focus on laser-based micro- and nanofabrication.",
       "role": "Master’s research",
       "highlights": [
-        "Researching laser welding and bonding of transparent materials.",
-        "Building a research direction around laser processing, materials engineering, and precision manufacturing."
+        "Carrying out femtosecond laser-joining experiments on transparent materials.",
+        "Examining processed regions using optical microscopy, SEM and Raman spectroscopy.",
+        "Using thermal modelling to explore possible explanations for the observed material response."
       ],
       "technologies": [
         "Femtosecond laser processing",
-        "Transparent materials",
+        "Microscopy",
+        "SEM",
+        "Raman spectroscopy",
         "Laser bonding"
       ],
       "visual": "laser",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "comsol-laser-thermal-modelling",
+      "title": "Thermal Modelling of Laser–Material Interaction",
+      "category": "Simulation",
+      "period": "Current MSc research",
+      "status": "Ongoing",
+      "summary": "Using COMSOL Multiphysics to support experimental laser-joining research by exploring local heating, cooling and thermomechanical response.",
+      "role": "Supporting simulation and interpretation within my MSc research",
+      "highlights": [
+        "Building finite-element heat-transfer models to examine the consequences of proposed energy-deposition mechanisms.",
+        "Exploring transient heating, heat spreading, cooling and temperature gradients.",
+        "Reviewing mesh resolution, solver behaviour and thermal energy balance.",
+        "Using Python-assisted workflows for model setup, post-processing and research figures.",
+        "Presenting conceptual illustrations here; quantitative results and processing settings are not published."
+      ],
+      "technologies": [
+        "COMSOL Multiphysics",
+        "Heat transfer",
+        "Finite-element modelling",
+        "Python",
+        "Thermomechanical analysis"
+      ],
+      "visual": "simulation",
       "image": "",
       "link": ""
     },
@@ -200,6 +234,18 @@
   ],
   "skillGroups": [
     {
+      "id": "comsol-modelling",
+      "title": "COMSOL and thermal modelling",
+      "items": [
+        "COMSOL Multiphysics",
+        "Transient heat transfer",
+        "Thermomechanical analysis",
+        "Finite-element modelling",
+        "Mesh and solver checks",
+        "Scientific visualisation"
+      ]
+    },
+    {
       "id": "design-manufacturing",
       "title": "Design and manufacturing",
       "items": [
@@ -212,10 +258,9 @@
     },
     {
       "id": "simulation-numerical-tools",
-      "title": "Simulation and numerical tools",
+      "title": "Numerical and engineering tools",
       "items": [
         "Ansys Mechanical",
-        "COMSOL Multiphysics",
         "MATLAB",
         "Simulink"
       ]
@@ -226,13 +271,18 @@
       "items": [
         "Femtosecond laser processing",
         "Transparent materials",
-        "Laser bonding"
+        "Laser bonding",
+        "Optical microscopy",
+        "SEM",
+        "Raman spectroscopy"
       ]
     },
     {
       "id": "programming-prototyping",
       "title": "Programming and prototyping",
       "items": [
+        "Python",
+        "Simulation post-processing",
         "C",
         "C++",
         "Arduino IDE",
