@@ -3,6 +3,7 @@ import localFont from "next/font/local";
 import { sitePath } from "@/lib/site-path";
 import "./globals.css";
 import "./research-refresh.css";
+import "./research-case-study.css";
 
 const manrope = localFont({
   src: "../public/fonts/manrope.woff2",

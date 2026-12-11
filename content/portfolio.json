@@ -65,8 +65,8 @@
         "Laser bonding"
       ],
       "visual": "laser",
-      "image": "",
-      "link": ""
+      "image": "/media/research/microscopy-track-detail.webp",
+      "link": "/research/#sapphire-joining"
     },
     {
       "id": "comsol-laser-thermal-modelling",
@@ -81,7 +81,7 @@
         "Exploring transient heating, heat spreading, cooling and temperature gradients.",
         "Reviewing mesh resolution, solver behaviour and thermal energy balance.",
         "Using Python-assisted workflows for model setup, post-processing and research figures.",
-        "Presenting conceptual illustrations here; quantitative results and processing settings are not published."
+        "Presenting selected qualitative model views without processing settings or numerical result scales."
       ],
       "technologies": [
         "COMSOL Multiphysics",
@@ -91,8 +91,8 @@
         "Thermomechanical analysis"
       ],
       "visual": "simulation",
-      "image": "",
-      "link": ""
+      "image": "/media/research/model-thermal-view.png",
+      "link": "/research/#research-gallery"
     },
     {
       "id": "social-media-email-automation",

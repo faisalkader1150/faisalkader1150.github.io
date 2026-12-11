@@ -11,7 +11,7 @@ The content and media were exported from the public portfolio during the migrati
 3. Commit the change to `main`.
 4. The **Publish portfolio to GitHub Pages** workflow builds and publishes the update.
 
-The file contains profile/contact details, projects, experience, education, skills, awards, community entries and languages. An invalid file fails the build instead of replacing the existing published site.
+The file contains profile/contact details, projects, experience, education, skills, awards, community entries and languages. The detailed sapphire research overview, supervisor link, methods and image captions are in `content/research.json`. An invalid file fails the build instead of replacing the existing published site.
 
 For a new portrait, replace `public/media/faisal-portrait.png`. For a new CV, replace `public/media/faisal-kader-cv.pdf`. Keep those filenames to avoid changing links. These are public website assets. Add new project images under `public/media/` and use `/media/filename.png` in the project's `image` field.
 
@@ -49,6 +49,10 @@ For a project repository such as `portfolio`, the workflow automatically applies
 
 ## Scope
 
-The current design includes an academic introduction, research-interest tags and a COMSOL section with temperature, mesh and heat-flow illustration modes. The illustrations are original website schematics, not exported research results. No simulation data, physical model dimensions or processing settings are included. Edit research interests in `profile.researchInterests`; the COMSOL project and skill entries are in the same content file as the other portfolio sections.
+The current design includes an academic introduction and a detailed sapphire research case study. Its image gallery presents experimental microscopy, a measured Raman trace, a thermal visualisation from the simulation report, and native COMSOL mesh and local-field views. The supervisor's name links to the official university profile. Images from separate specimens and model cases are identified as qualitative views, not a matched comparison.
+
+Public image copies in `public/media/research/` use exact non-AI cropping and label removal. Numerical axes, peak labels, processing settings and metadata have been removed. Retained microscopy pixels and the coloured Raman trace are unchanged. Original documents, raw measurements and model files are excluded. Keep numeric values out of research captions, alt text and filenames as well as the images themselves.
+
+An optional, separately labelled section retains the original website schematics for temperature, mesh and heat-flow concepts. These diagrams are illustrations, not exported results. Edit research interests in `profile.researchInterests`; the COMSOL project and skill entries are in the main portfolio content file.
 
 This repository contains the public portfolio content and its referenced public media. It excludes database credentials, Supabase account access, the previous authentication system, private source backups and local work logs. The existing external contact/social links are preserved.

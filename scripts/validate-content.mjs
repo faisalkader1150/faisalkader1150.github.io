@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const content = JSON.parse(fs.readFileSync(path.join(root, 'content/portfolio.json'), 'utf8'));
+const research = JSON.parse(fs.readFileSync(path.join(root, 'content/research.json'), 'utf8'));
 assert(content.profile?.name, 'Profile name is required');
 assert(Array.isArray(content.projects), 'Projects must be an array');
 const localFiles = new Set();
@@ -16,6 +17,27 @@ function walk(value) {
   else if (value && typeof value === 'object') Object.values(value).forEach(walk);
 }
 walk(content);
+walk(research);
+assert(research.title && research.supervisor?.name, 'Research title and supervisor are required');
+assert.equal(new URL(research.supervisor.url).hostname, 'pure.bit.edu.cn', 'Use the official supervisor profile');
+assert.deepEqual(research.gallery.map(group => group.id), ['microscopy', 'raman', 'simulation']);
+const researchAssets = [];
+function checkResearch(value) {
+  if (typeof value === 'string') {
+    assert(!/\d|(?:^|\s)[A-Z]:[\\/]|\.mph\b|\.docx\b|\.tiff?\b|\.csv\b/i.test(value), 'Public research text must exclude numbers and private source references');
+  } else if (Array.isArray(value)) value.forEach(checkResearch);
+  else if (value && typeof value === 'object') Object.values(value).forEach(checkResearch);
+}
+checkResearch(research);
+for (const group of research.gallery) {
+  assert(group.images.length > 0, 'Each research category needs an image');
+  for (const image of group.images) {
+    assert(image.title && image.alt && image.caption, 'Research images need titles, alt text and captions');
+    assert(/^\/media\/research\/[a-z-]+\.(?:png|webp)$/.test(image.src), 'Research assets must use neutral names');
+    researchAssets.push(image.src);
+  }
+}
+assert.equal(researchAssets.length, new Set(researchAssets).size, 'Duplicate research images');
 for (const file of localFiles) {
   const target = path.resolve(root, 'public', file.slice(1));
   assert(target.startsWith(path.resolve(root, 'public') + path.sep), 'Invalid local media path');
@@ -23,4 +45,4 @@ for (const file of localFiles) {
   assert(bytes.length > 0, `Empty media: ${file}`);
   if (file.endsWith('.pdf')) assert.equal(bytes.subarray(0, 5).toString(), '%PDF-');
 }
-console.log(`Content checked: ${content.projects.length} projects; ${localFiles.size} local media files; no Supabase media URLs.`);
+console.log(`Content checked: ${content.projects.length} projects; ${localFiles.size} local media files; ${researchAssets.length} qualitative research images; no numerical research labels or Supabase media URLs.`);
