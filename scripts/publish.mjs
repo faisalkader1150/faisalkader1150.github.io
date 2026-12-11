@@ -33,7 +33,13 @@ run('git', ['commit', '-m', 'Migrate portfolio to static GitHub Pages hosting'])
 run('gh', ['repo', 'create', repository, '--public', '--description', 'Faisal Kader - mechanical engineering, laser research and automation portfolio', '--source', '.', '--remote', 'origin']);
 // Git asks the authenticated CLI for credentials; no token enters source or command arguments.
 run('git', ['-c', 'credential.helper=', '-c', 'credential.helper=!gh auth git-credential', 'push', '-u', 'origin', 'main']);
-run('gh', ['api', '--method', 'POST', `repos/${repository}/pages`, '-f', 'build_type=workflow'], true);
+try {
+  run('gh', ['api', '--method', 'POST', `repos/${repository}/pages`, '-f', 'build_type=workflow'], true);
+} catch (error) {
+  // Profile-site repositories may have Pages enabled automatically on first push.
+  if (!/409/.test(String(error.stderr))) throw error;
+  run('gh', ['api', '--method', 'PUT', `repos/${repository}/pages`, '-f', 'build_type=workflow'], true);
+}
 run('gh', ['workflow', 'run', 'pages.yml', '--repo', repository, '--ref', 'main']);
 console.log(`Repository: https://github.com/${repository}`);
 console.log('Publishing requested. Verify the Pages workflow and the live website before replacing an old link.');
