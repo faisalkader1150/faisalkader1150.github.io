@@ -1,0 +1,336 @@
+{
+  "profile": {
+    "name": "Mohammad Faisal Kader",
+    "shortName": "Faisal Kader",
+    "initials": "FK",
+    "role": "Mechanical engineering master’s student",
+    "titles": [
+      "Mechanical Engineer",
+      "Laser Micro- and Nanofabrication Researcher"
+    ],
+    "location": "Beijing, China",
+    "headline": "Mechanical Engineering at\na finer scale.",
+    "intro": "I’m a mechanical engineering master’s student at Beijing Institute of Technology. My work spans laser processing of transparent materials, mechanical prototyping, and n8n workflow automation.",
+    "about": [
+      "After earning my bachelor’s degree at Beijing Institute of Graphic Communication, I began master’s studies in Mechanical Engineering at Beijing Institute of Technology in September 2025.",
+      "My current research focuses on femtosecond laser bonding and fabrication of transparent materials. I’m interested in precision manufacturing and the connections between laser processing, materials engineering, and advanced device manufacturing.",
+      "Outside the lab, I have worked in machine maintenance, prototyping, and international business. I have also developed n8n workflows for social media publishing and customer email support."
+    ],
+    "email": "mohammadkader1150@gmail.com",
+    "phone": "+86 132 6329 6957",
+    "whatsapp": "+8801791347111",
+    "wechat": "Faisal1150",
+    "linkedin": "https://www.linkedin.com/in/faisal11-",
+    "socialLinks": [
+      {
+        "platform": "facebook",
+        "url": "https://www.facebook.com/"
+      },
+      {
+        "platform": "instagram",
+        "url": "https://www.instagram.com/"
+      },
+      {
+        "platform": "github",
+        "url": "https://github.com/"
+      }
+    ],
+    "photo": "/media/faisal-portrait.png",
+    "cv": "/media/faisal-kader-cv.pdf"
+  },
+  "projects": [
+    {
+      "id": "femtosecond-laser-processing",
+      "title": "Femtosecond Laser Processing of Transparent Materials",
+      "category": "Research",
+      "period": "Sep 2025–Present",
+      "status": "Ongoing",
+      "summary": "Current master’s research into femtosecond laser welding and bonding of transparent materials, within a broader focus on laser-based micro- and nanofabrication.",
+      "role": "Master’s research",
+      "highlights": [
+        "Researching laser welding and bonding of transparent materials.",
+        "Building a research direction around laser processing, materials engineering, and precision manufacturing."
+      ],
+      "technologies": [
+        "Femtosecond laser processing",
+        "Transparent materials",
+        "Laser bonding"
+      ],
+      "visual": "laser",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "social-media-email-automation",
+      "title": "Multi-Account Publishing & Customer Support Automation",
+      "category": "Automation",
+      "period": "Jun–Jul 2025",
+      "status": "Completed",
+      "summary": "Built n8n agents for one-click publishing across multiple social media accounts and automatic replies to routine customer service emails, reducing repetitive work.",
+      "role": "Workflow development",
+      "highlights": [
+        "Built a centralized publishing agent for multiple Facebook, Instagram, and YouTube accounts.",
+        "Enabled content distribution across accounts from a single action.",
+        "Developed a separate email agent to answer routine service inquiries.",
+        "Reduced manual workload so the team could handle more routine tasks in less time."
+      ],
+      "technologies": [
+        "n8n",
+        "Facebook",
+        "Instagram",
+        "YouTube",
+        "Email automation"
+      ],
+      "visual": "automation",
+      "image": "",
+      "link": ""
+    },
+    {
+      "id": "oxygen-concentrator-integration",
+      "title": "Oxygen Concentrator Integration",
+      "category": "Engineering",
+      "period": "May–Jun 2024",
+      "status": "Completed",
+      "summary": "Helped integrate an oxygen concentrator into a cocktail machine, from component-fit measurements and engineering calculations to customer prototype preparation.",
+      "role": "Engineering support and prototyping",
+      "highlights": [
+        "Measured available space and helped fit the compressor and related components.",
+        "Supported engineering calculations, data collection, and technical documentation.",
+        "Helped prepare a customer prototype and its handoff to production."
+      ],
+      "technologies": [
+        "Mechanical integration",
+        "Prototyping",
+        "Engineering documentation"
+      ],
+      "visual": "mechanical",
+      "image": "",
+      "link": ""
+    }
+  ],
+  "experience": [
+    {
+      "id": "ling-yan-biotechnology",
+      "role": "Strategic Marketing Consultant",
+      "company": "Ling Yan Biotechnology",
+      "period": "Jan–Mar 2026",
+      "location": "Beijing, China",
+      "description": "Supported overseas market expansion, cross-border social media outreach, and staff training in communication with international buyers.",
+      "kind": "Three-month contract"
+    },
+    {
+      "id": "beijing-yundian",
+      "role": "Social Media Manager and International Cooperation Expert",
+      "company": "Beijing Yundian",
+      "period": "May–Nov 2025",
+      "location": "Beijing, China",
+      "description": "Managed company social media, supported cooperation with overseas companies, and contributed to proposals and business discussions. Developed an n8n automation agent.",
+      "kind": "Automation and international cooperation"
+    },
+    {
+      "id": "sinzeus",
+      "role": "International Trading, Engineering Section",
+      "company": "Sinzeus",
+      "period": "Dec 2024–Apr 2025",
+      "location": "Beijing, China",
+      "description": "Coordinated international buyer orders and supplier relationships, and led an international sales team.",
+      "kind": "International business"
+    },
+    {
+      "id": "beijing-zhennan-xingye",
+      "role": "Assistant Engineer, Engine Maintenance",
+      "company": "Beijing Zhennan Xingye Automobile Co., Ltd.",
+      "period": "Sep 2024–Mar 2025",
+      "location": "Beijing, China",
+      "description": "Worked on engine maintenance in a weekend role to gain practical engineering experience.",
+      "kind": "Weekend role"
+    },
+    {
+      "id": "beijing-gaoxin-huakang",
+      "role": "Assistant Mechanical Engineer",
+      "company": "Beijing Gaoxin Huakang Technology Co., Ltd.",
+      "period": "Apr–Nov 2024",
+      "location": "Beijing, China",
+      "description": "Supported machine maintenance, assembly-line troubleshooting, and machine development with the engineering team. Communicated with international buyers.",
+      "kind": "Mechanical engineering"
+    },
+    {
+      "id": "zhonghai-tianyi",
+      "role": "Design Assistant Intern",
+      "company": "Zhonghai Tianyi High-End Home Improvement Office",
+      "period": "Feb–Apr 2024",
+      "location": "Beijing, China",
+      "description": "Design assistant internship.",
+      "kind": "Internship"
+    },
+    {
+      "id": "abdul-transport-agency",
+      "role": "Supervisor",
+      "company": "Abdul Transport Agency",
+      "period": "Oct 2018–Aug 2021",
+      "location": "Chakaria, Bangladesh",
+      "description": "Supported business supervision.",
+      "kind": "Business operations"
+    },
+    {
+      "id": "chakaria-ideal-high-school",
+      "role": "Assistant Teacher",
+      "company": "Chakaria Ideal High School",
+      "period": "Jan 2019–Nov 2020",
+      "location": "Chakaria, Bangladesh",
+      "description": "Assistant teaching role.",
+      "kind": "Education"
+    }
+  ],
+  "education": [
+    {
+      "id": "beijing-institute-of-technology",
+      "degree": "Master’s studies in Mechanical Engineering",
+      "institution": "Beijing Institute of Technology",
+      "period": "Sep 2025–Present",
+      "description": "Current research focuses on laser-based micro- and nanofabrication, with work on laser bonding and fabrication of transparent materials."
+    },
+    {
+      "id": "beijing-institute-of-graphic-communication",
+      "degree": "Bachelor’s degree",
+      "institution": "Beijing Institute of Graphic Communication",
+      "period": "Sep 2021–Jul 2025",
+      "description": "Undergraduate studies in Beijing."
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "design-manufacturing",
+      "title": "Design and manufacturing",
+      "items": [
+        "AutoCAD",
+        "SolidWorks",
+        "SolidCAM",
+        "CATIA",
+        "SketchUp"
+      ]
+    },
+    {
+      "id": "simulation-numerical-tools",
+      "title": "Simulation and numerical tools",
+      "items": [
+        "Ansys Mechanical",
+        "COMSOL Multiphysics",
+        "MATLAB",
+        "Simulink"
+      ]
+    },
+    {
+      "id": "laser-research",
+      "title": "Laser research",
+      "items": [
+        "Femtosecond laser processing",
+        "Transparent materials",
+        "Laser bonding"
+      ]
+    },
+    {
+      "id": "programming-prototyping",
+      "title": "Programming and prototyping",
+      "items": [
+        "C",
+        "C++",
+        "Arduino IDE",
+        "Mechanical prototyping"
+      ]
+    },
+    {
+      "id": "workflow-automation",
+      "title": "Workflow automation",
+      "items": [
+        "n8n",
+        "Social media publishing",
+        "Email inquiry automation"
+      ]
+    },
+    {
+      "id": "communication-design",
+      "title": "Communication and design",
+      "items": [
+        "Adobe Photoshop",
+        "Adobe Illustrator",
+        "Microsoft Excel",
+        "Microsoft PowerPoint",
+        "Microsoft Word",
+        "International buyer communication"
+      ]
+    }
+  ],
+  "awards": [
+    {
+      "id": "beijing-municipal-scholarship",
+      "title": "Beijing Municipal Government Scholarship",
+      "organization": "Beijing Municipal Government",
+      "year": ""
+    },
+    {
+      "id": "international-student-photo-contest",
+      "title": "Second Place, International Student Photo Contest",
+      "organization": "Beijing Institute of Graphic Communication",
+      "year": "2022"
+    },
+    {
+      "id": "beijing-in-my-eyes",
+      "title": "Award of Excellence, Beijing in My Eyes Photo Contest",
+      "organization": "",
+      "year": "2023"
+    }
+  ],
+  "community": [
+    {
+      "id": "development-innovation-foundation",
+      "role": "District Ambassador",
+      "organization": "Bangladesh Development & Innovation Care Foundation",
+      "period": "Apr 2021–Mar 2023",
+      "description": "District ambassador role."
+    },
+    {
+      "id": "chakaria-blood-donor-society",
+      "role": "Blood Donor and Transport Director",
+      "organization": "Chakaria Blood Donor Society",
+      "period": "",
+      "description": "Blood donation and transport coordination."
+    },
+    {
+      "id": "voice-of-humanity",
+      "role": "Volunteer",
+      "organization": "Voice of Humanity",
+      "period": "",
+      "description": "Supported people in need and Myanmar refugees."
+    },
+    {
+      "id": "bigc-volunteer",
+      "role": "Volunteer",
+      "organization": "Beijing Institute of Graphic Communication",
+      "period": "",
+      "description": "University volunteer role."
+    }
+  ],
+  "languages": [
+    {
+      "name": "Bengali",
+      "level": "Native"
+    },
+    {
+      "name": "English",
+      "level": "C1–C2, self-assessed"
+    },
+    {
+      "name": "Chinese",
+      "level": "B1–B2, self-assessed"
+    },
+    {
+      "name": "Hindi",
+      "level": "C1 listening; A1–A2 reading, speaking, and writing, self-assessed"
+    },
+    {
+      "name": "Urdu",
+      "level": "C1 listening; A1–B1 reading, speaking, and writing, self-assessed"
+    }
+  ]
+}
