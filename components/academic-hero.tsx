@@ -12,7 +12,11 @@ export default function AcademicHero({ content, socialIcons }: { content: Portfo
         <h1 id="hero-title">{profile.name}</h1>
         <p className="academic-headline">{profile.headline.split("\n").join(" ")}</p>
         <p className="academic-bio">{profile.intro}</p>
-        <div className="research-interests"><span className="small-label">RESEARCH INTERESTS</span><div>{profile.researchInterests.map(interest => <span key={interest}>{interest}</span>)}</div></div>
+        <div className="research-interests"><span className="small-label">RESEARCH INTERESTS</span><div>{profile.researchInterests.map(interest => {
+          const [title, ...lines] = interest.split("\n");
+          const description = lines.join("\n").trim();
+          return description ? <details className="research-interest-detail" key={interest}><summary>{title}</summary><p>{description}</p></details> : <span key={interest}>{title}</span>;
+        })}</div></div>
         <div className="hero-actions"><a className="button button-primary" href={sitePath("/research")}>Explore my research <ArrowUpRight size={18} /></a>{profile.cv && <a className="button button-outline" href={sitePath(profile.cv)} target="_blank" rel="noreferrer">Download CV <Download size={17} /></a>}</div>
         {socialIcons}
       </div>

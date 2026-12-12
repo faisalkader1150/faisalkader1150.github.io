@@ -20,6 +20,21 @@ For example, you can replace the words in this line while leaving its punctuatio
 
 The site checks the content before publishing. If a check fails, the previous successful website stays online. Open the failed workflow, read the error, and correct the file.
 
+### Add research-interest descriptions
+
+The homepage accepts up to eight research-interest entries. An entry can contain a short title alone, or a title and description separated by `\n`:
+
+```json
+"researchInterests": [
+  "Ultrafast Laser–Material Interaction\nUnderstanding local heating and material modification during laser processing.",
+  "Precision manufacturing"
+]
+```
+
+Keep each quoted entry on one code line. Type a backslash followed by `n` where you want the title to end; pressing Enter inside the quotation marks makes the JSON invalid. Normal line breaks between separate entries are fine.
+
+The website displays the title as an expandable item. Visitors can click it to read the description. Each complete entry can contain up to five hundred characters.
+
 ## Which file controls each part?
 
 | What you want to change | File or section |

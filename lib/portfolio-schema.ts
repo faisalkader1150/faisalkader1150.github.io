@@ -62,7 +62,7 @@ export const profileSchema = z
     shortName: z.string().min(1).max(80),
     initials: z.string().min(1).max(8),
     role: label,
-    researchInterests: z.array(z.string().trim().min(1).max(120)).max(8).default([]),
+    researchInterests: z.array(z.string().trim().min(1).max(500)).max(8).default([]),
     titles: z.array(z.string().trim().min(1).max(120)).max(12).default([
       "Mechanical Engineer",
       "Laser Micro- and Nanofabrication Researcher",

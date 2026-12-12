@@ -38,21 +38,14 @@
     "photo": "/media/faisal-portrait.png",
     "cv": "/media/faisal-kader-cv.pdf",
     "researchInterests": [
-      "1.Ultrafast Laser–Material Interaction
-Understanding energy deposition, local heating and material modification during femtosecond laser processing.",
-      "2.Laser Joining of Sapphire and Transparent Materials
-Investigating direct joining, interfacial modification and the influence of plate stacking.",
-       "3.Laser Microfabrication and Precision Manufacturing
-Exploring laser-based fabrication of small features and components for engineering applications.",
-       "4.Thermal and Thermomechanical Modelling
-Using COMSOL or other multiphysics software to investigate heat transfer, temperature gradients, thermal stress and deformation.",
-       "5.Crack Formation in Laser-Processed Brittle Materials
-Studying how processing conditions and material arrangement influence cracking and joint integrity.",
-      "6.Materials Characterisation through Microscopy and Raman Spectroscopy
-Examining processed regions and relating experimental observations to possible material responses.",
-"7.Scientific Computing and Research Automation
-Developing Python-assisted workflows for simulation, data analysis, visualisation and repetitive research tasks.",
-       "8.Precision manufacturing"
+      "1.Ultrafast Laser–Material Interaction\nUnderstanding energy deposition, local heating and material modification during femtosecond laser processing.",
+      "2.Laser Joining of Sapphire and Transparent Materials\nInvestigating direct joining, interfacial modification and the influence of plate stacking.",
+      "3.Laser Microfabrication and Precision Manufacturing\nExploring laser-based fabrication of small features and components for engineering applications.",
+      "4.Thermal and Thermomechanical Modelling\nUsing COMSOL or other multiphysics software to investigate heat transfer, temperature gradients, thermal stress and deformation.",
+      "5.Crack Formation in Laser-Processed Brittle Materials\nStudying how processing conditions and material arrangement influence cracking and joint integrity.",
+      "6.Materials Characterisation through Microscopy and Raman Spectroscopy\nExamining processed regions and relating experimental observations to possible material responses.",
+      "7.Scientific Computing and Research Automation\nDeveloping Python-assisted workflows for simulation, data analysis, visualisation and repetitive research tasks.",
+      "8.Precision manufacturing"
     ]
   },
   "projects": [
