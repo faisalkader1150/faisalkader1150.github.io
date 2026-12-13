@@ -81,6 +81,8 @@ The public videos and their poster images are in `public/media/research/`. You c
 
 Use browser-compatible MP4 video. Remove numerical labels and metadata from every frame. Keep the colour range consistent within an animation, and explain any change to playback timing in the caption. Use real simulation frames for model results; identify any explanatory animation as an illustration.
 
+The current clips are local pulse heating, interface von Mises elastic stress and interface signed first principal elastic stress. The stress clips belong to a separate bulk elastic reference model. Keep that distinction in their captions if you replace the movies. The first clip fills a row, and the related stress clips sit side by side on wider screens.
+
 Upload only the prepared public media. Native model files, raw measurements and source reports belong outside this public repository.
 
 ## Recover earlier text

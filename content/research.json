@@ -132,13 +132,19 @@
       "title": "Local pulse heating",
       "src": "/media/research/model-pulse-heating.mp4",
       "poster": "/media/research/model-pulse-poster.png",
-      "caption": "The local temperature field develops during a modelled pulse. Frames come from the stored COMSOL solution, using a fixed colour range."
+      "caption": "The local temperature field develops during a modelled pulse. Frames come from the stored COMSOL solution, using a fixed colour range and adjusted display proportions."
     },
     {
-      "title": "Post-pulse cooling",
-      "src": "/media/research/model-post-pulse-cooling.mp4",
-      "poster": "/media/research/model-cooling-poster.png",
-      "caption": "Heat spreads away from the initially heated region during the local model's cooling stage. The colour range is the same as in the heating animation."
+      "title": "Interface von Mises elastic stress",
+      "src": "/media/research/model-interface-von-mises.mp4",
+      "poster": "/media/research/model-interface-von-mises-poster.png",
+      "caption": "Equivalent elastic stress develops across the plate interface in the bulk reference model. The animation shows its spatial distribution through heating and cooling."
+    },
+    {
+      "title": "Interface signed first principal elastic stress",
+      "src": "/media/research/model-interface-principal-stress.mp4",
+      "poster": "/media/research/model-interface-principal-stress-poster.png",
+      "caption": "The signed first principal elastic stress changes across the interface in the same bulk reference model. This calculation is separate from the local pulse-heating model."
     }
   ]
 }
